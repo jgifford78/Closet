@@ -6,7 +6,7 @@ worn log, export and import.
 ## Run
 
 ```
-npm install
+npm ci
 npx playwright install chromium     # once
 npm run test:e2e
 ```
